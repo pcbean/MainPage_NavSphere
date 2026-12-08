@@ -1,33 +1,10 @@
-# NavSphere
 
-
-<p align="center">
-  <strong>现代化导航管理平台 | Modern Navigation Management Platform</strong>
-</p>
-
-<p align="center">
-  <a href="https://github.com/tianyaxiang/NavSphere/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/tianyaxiang/NavSphere?style=flat-square"></a>
-  <a href="https://github.com/tianyaxiang/NavSphere/network"><img alt="GitHub forks" src="https://img.shields.io/github/forks/tianyaxiang/NavSphere?style=flat-square"></a>
-  <a href="https://github.com/tianyaxiang/NavSphere/issues"><img alt="GitHub issues" src="https://img.shields.io/github/issues/tianyaxiang/NavSphere?style=flat-square"></a>
-  <a href="https://github.com/tianyaxiang/NavSphere/blob/main/LICENSE"><img alt="GitHub license" src="https://img.shields.io/github/license/tianyaxiang/NavSphere?style=flat-square"></a>
-</p>
-
-<p align="center">
-  <a href="https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Ftianyaxiang%2FNavSphere&env=GITHUB_CLIENT_ID,GITHUB_SECRET,GITHUB_OWNER,GITHUB_REPO,GITHUB_BRANCH,NEXTAUTH_URL,NEXT_PUBLIC_API_URL&envDescription=GitHub%20OAuth%20%E5%92%8C%E6%95%B0%E6%8D%AE%E4%BB%93%E5%BA%93%E9%85%8D%E7%BD%AE&envLink=https%3A%2F%2Fgithub.com%2Ftianyaxiang%2FNavSphere%23%E7%8E%AF%E5%A2%83%E5%8F%98%E9%87%8F%E8%AE%BE%E7%BD%AE&project-name=navsphere&repository-name=navsphere">
-    <img src="https://vercel.com/button" alt="Deploy with Vercel"/>
-  </a>
-</p>
 
 ## 📖 项目简介
 
-NavSphere 是一个基于 Next.js 14 构建的现代化导航管理平台，专为个人和团队打造的书签管理和导航门户解决方案。通过 GitHub 作为数据存储后端，提供安全、可靠的导航数据管理体验。<a href="https://mp.weixin.qq.com/s/90LUmKilfLZfc5L63Ej3Sg" target="_blank">[手把手快速部署教程]</a>
+一个基于 Next.js 14 构建的现代化导航管理平台，专为个人和团队打造的书签管理和导航门户解决方案。通过 GitHub 作为数据存储后端，提供安全、可靠的导航数据管理体验。<a href="https://mp.weixin.qq.com/s/90LUmKilfLZfc5L63Ej3Sg" target="_blank">[手把手快速部署教程]</a>
 
-<p align="center">
-  <img src="doc/n.png" alt="NavSphere Logo" />
-</p>
-<p align="center">
-  <img src="doc/b.png" alt="NavSphere Logo" />
-</p>
+
 
 ## ✨ 核心特性
 
@@ -60,24 +37,23 @@ NavSphere 是一个基于 Next.js 14 构建的现代化导航管理平台，专�
 
 ## � 浏速览器插件
 
-为了提供更便捷的使用体验，我们开发了配套的浏览器扩展插件，让你可以一键收藏网站到 NavSphere 导航。
+为了提供更便捷的使用体验，我们开发了配套的浏览器扩展插件，让你可以一键收藏网站到 导航。
 
 ### 插件特性
 
-- 🚀 **一键收藏**: 在任意网页上一键添加到 NavSphere 导航
+- 🚀 **一键收藏**: 在任意网页上一键添加到导航
 - 🎯 **智能识别**: 自动获取网站标题、描述和图标
 - 📂 **分类管理**: 支持选择或创建分类目录
-- 🔄 **实时同步**: 与 NavSphere 平台实时同步数据
+- 🔄 **实时同步**: 与 平台实时同步数据
 - 🌐 **多浏览器支持**: 支持 Chrome、Firefox、Edge 等主流浏览器
 
 ### 安装使用
 
 1. **获取插件**
-   - 访问 [NavSphere Extension](https://github.com/tianyaxiang/navsphere-extension)
    - 下载最新版本或从应用商店安装（暂时未上架）
 
 2. **配置连接**
-   - 在插件设置中配置你的 NavSphere 站点地址
+   - 在插件设置中配置你的 站点地址
    - 完成 GitHub 授权连接
 
 3. **开始使用**
@@ -86,11 +62,6 @@ NavSphere 是一个基于 Next.js 14 构建的现代化导航管理平台，专�
 
 ## 🚀 快速开始
 
-### 一键部署
-
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Ftianyaxiang%2FNavSphere&env=GITHUB_CLIENT_ID,GITHUB_SECRET,GITHUB_OWNER,GITHUB_REPO,GITHUB_BRANCH,NEXTAUTH_URL,NEXT_PUBLIC_API_URL&envDescription=GitHub%20OAuth%20%E5%92%8C%E6%95%B0%E6%8D%AE%E4%BB%93%E5%BA%93%E9%85%8D%E7%BD%AE&envLink=https%3A%2F%2Fgithub.com%2Ftianyaxiang%2FNavSphere%23%E7%8E%AF%E5%A2%83%E5%8F%98%E9%87%8F%E8%AE%BE%E7%BD%AE&project-name=navsphere&repository-name=navsphere)
-
-点击上方按钮即可一键部署到 Vercel，部署完成后需要配置环境变量。
 
 ### 环境要求
 
@@ -102,8 +73,8 @@ NavSphere 是一个基于 Next.js 14 构建的现代化导航管理平台，专�
 
 1. **克隆项目**
 ```bash
-git clone https://github.com/tianyaxiang/NavSphere.git
-cd NavSphere
+git clone https://github.com/tianyaxiang/.git
+cd 
 ```
 
 2. **安装依赖**
@@ -153,7 +124,7 @@ NEXT_PUBLIC_API_URL=http://localhost:3000
    - 点击 "New OAuth App"
    - 填写应用信息：
      ```
-     Application name: NavSphere
+     Application name: 
      Homepage URL: http://localhost:3000
      Authorization callback URL: http://localhost:3000/api/auth/callback/github
      ```
@@ -166,7 +137,7 @@ NEXT_PUBLIC_API_URL=http://localhost:3000
 
 1. **创建数据仓库**
    - 访问 [GitHub New Repository](https://github.com/new)
-   - 仓库名建议: `navsphere-data`
+   - 仓库名建议: `-data`
    - 可选择 Public 或 Private
 
 2. **初始化数据文件**
@@ -193,7 +164,7 @@ NEXT_PUBLIC_API_URL=http://localhost:3000
 
 1. **点击部署按钮**
    
-   [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Ftianyaxiang%2FNavSphere&env=GITHUB_CLIENT_ID,GITHUB_SECRET,GITHUB_OWNER,GITHUB_REPO,GITHUB_BRANCH,NEXTAUTH_URL,NEXT_PUBLIC_API_URL&envDescription=GitHub%20OAuth%20%E5%92%8C%E6%95%B0%E6%8D%AE%E4%BB%93%E5%BA%93%E9%85%8D%E7%BD%AE&envLink=https%3A%2F%2Fgithub.com%2Ftianyaxiang%2FNavSphere%23%E7%8E%AF%E5%A2%83%E5%8F%98%E9%87%8F%E8%AE%BE%E7%BD%AE&project-name=navsphere&repository-name=navsphere)
+   [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Ftianyaxiang%2F&env=GITHUB_CLIENT_ID,GITHUB_SECRET,GITHUB_OWNER,GITHUB_REPO,GITHUB_BRANCH,NEXTAUTH_URL,NEXT_PUBLIC_API_URL&envDescription=GitHub%20OAuth%20%E5%92%8C%E6%95%B0%E6%8D%AE%E4%BB%93%E5%BA%93%E9%85%8D%E7%BD%AE&envLink=https%3A%2F%2Fgithub.com%2Ftianyaxiang%2F%23%E7%8E%AF%E5%A2%83%E5%8F%98%E9%87%8F%E8%AE%BE%E7%BD%AE&project-name=&repository-name=)
 
 2. **配置环境变量**
    
@@ -277,8 +248,8 @@ NEXT_PUBLIC_API_URL=http://localhost:3000
 
 1. **克隆项目**
 ```bash
-git clone https://github.com/tianyaxiang/NavSphere.git
-cd NavSphere
+git clone https://github.com/tianyaxiang/.git
+cd 
 ```
 
 2. **配置环境变量**
@@ -291,7 +262,7 @@ cp .env.example .env.local
 
 1. **构建镜像**
 ```bash
-docker build -f docker/Dockerfile -t navsphere:latest .
+docker build -f docker/Dockerfile -t :latest .
 ```
 
 2. **使用 Docker Compose**
@@ -379,7 +350,7 @@ docker-compose -f docker/docker-compose.yml down
 ```json
 {
   "basic": {
-    "title": "NavSphere",
+    "title": "",
     "description": "现代化导航管理平台",
     "keywords": "导航,书签,管理"
   },
@@ -416,7 +387,7 @@ pnpm clean
 ### 项目结构
 
 ```
-NavSphere/
+/
 ├── app/                    # Next.js App Router
 │   ├── api/               # API 路由
 │   ├── components/        # 页面组件
@@ -495,58 +466,6 @@ NavSphere/
 6. **查看构建日志**: 在 Cloudflare Pages Dashboard 中查看详细的构建和部署日志
 </details>
 
-
-## 💖 支持我们
-
-如果这个项目对你有帮助，欢迎支持我们的开发工作！
-
-<p align="center">
-  <img src="doc/a.jpg" alt="打赏码" width="300" />
-</p>
-
-<p align="center">
-  <strong>扫码支持 | 您的支持是我们持续开发的动力</strong>
-</p>
-
-## 🌐 Community
-
- [Email](mailto:tianyaxiang@qq.com) | [Twitter](https://x.com/tianyaxiang)
-
-## 🤝 贡献指南
-
-我们欢迎所有形式的贡献！
-
-### 贡献方式
-
-1. **报告问题**: 在 [Issues](https://github.com/tianyaxiang/NavSphere/issues) 中报告 bug
-2. **功能建议**: 提出新功能想法
-3. **代码贡献**: 提交 Pull Request
-4. **文档改进**: 完善项目文档
-
-### 开发流程
-
-1. Fork 项目
-2. 创建功能分支: `git checkout -b feature/amazing-feature`
-3. 提交更改: `git commit -m 'Add amazing feature'`
-4. 推送分支: `git push origin feature/amazing-feature`
-5. 创建 Pull Request
-
-## 📄 许可证
-
-本项目基于 [MIT License](LICENSE) 开源协议。
-
-## � 相关项目
-
-- **[NavSphere Extension](https://github.com/tianyaxiang/navsphere-extension)** - 配套浏览器扩展插件
-- **[NavSphere Docs](https://github.com/tianyaxiang/NavSphere/tree/main/docs)** - 详细文档和教程
-
-## 🙏 致谢
-
-- [Next.js](https://nextjs.org/) - 强大的 React 框架
-- [Tailwind CSS](https://tailwindcss.com/) - 优秀的 CSS 框架
-- [Radix UI](https://www.radix-ui.com/) - 无障碍组件库
-- [Cloudflare Pages](https://pages.cloudflare.com/) - 可靠的部署平台
-- 所有为项目做出贡献的开发者
 
 
 ---
